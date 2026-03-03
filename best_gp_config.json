@@ -1,0 +1,9 @@
+{
+    "kernel_type": "ExpSineSquared",
+    "params": {
+        "noise_level": 0.0002853073387158664,
+        "amplitude": 0.621613089165705,
+        "length_scale": 7.868500347724414,
+        "periodicity": 1.9533477407184079
+    }
+}

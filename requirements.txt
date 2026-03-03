@@ -1,0 +1,7 @@
+numpy
+pandas
+openai
+python-dotenv
+xgboost
+scikit-learn
+optuna

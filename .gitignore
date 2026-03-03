@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*/__pycache__/
+*.pyc
+.DS_Store
+.idea/
+evolution.log
+models/candidate_*.py
+venv/
+*.db
+*.csv
